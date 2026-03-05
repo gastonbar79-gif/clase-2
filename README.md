@@ -28,7 +28,9 @@ La sintaxis es muy parecida, solo cambia un signo de exclamación:
 
 Link: [Texto del enlace](URL)
 
-Imagen: ![Texto alternativo](URL de la imagen)
+Imagen: "![Texto alternativo](URL de la imagen)"
+![Texto alternativo](https://static.wikia.nocookie.net/lossimpson/images/4/4c/Jimbo_Jones2.png/revision/latest?cb=20100322231013&path-prefix=es)
+
 
 5. Código y Citas
 Código en línea: Para resaltar una función() usas comillas simples invertidas (backticks).
